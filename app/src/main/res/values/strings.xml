@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Cyvra Security</string>
+    <string name="accessibility_service_description">Cyvra Security Service monitors app launches to protect your private apps with the Fake Crash shield. When a protected app is opened, it will show a fake \'Not Responding\' dialog that only you can bypass using your secret gesture.</string>
+</resources>
